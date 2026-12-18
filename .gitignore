@@ -1,2 +1,14 @@
-/Manifest.toml
+Manifest.toml
 examples/*.png
+
+# Coverage / allocation tracking
+*.jl.cov
+*.jl.*.cov
+*.jl.mem
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*~
+\#*
+.#*
